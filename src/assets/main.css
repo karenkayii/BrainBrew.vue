@@ -1,0 +1,76 @@
+@import './base.css';
+#app {
+    max-width: 1280px;
+    margin: 0 auto;
+    /* Centers app horizontally */
+    padding: 2rem;
+    /* Adds space inside the container */
+    font-weight: normal;
+    /* Makes text weight consistent */
+}
+
+a,
+.green {
+    text-decoration: none;
+    /* Removes underline */
+    color: hsla(160, 100%, 37%, 1);
+    /* Green accent color */
+    transition: 0.4s;
+    /* Smooth hover transition */
+    padding: 3px;
+    /* Adds breathing room */
+}
+
+@media (hover: hover) {
+    a:hover {
+        background-color: hsla(160, 100%, 37%, 0.2);
+    }
+}
+
+@media (min-width: 1024px) {
+    body {
+        display: flex;
+        place-items: center;
+    }
+    #app {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        padding: 0 2rem;
+    }
+     :root {
+        --brew-bg: #f9f6f2;
+        --brew-card: #fffaf5;
+        --brew-accent: #c67c4e;
+        --brew-dark: #4e342e;
+        --brew-light: #f1e3d3;
+    }
+    body {
+        background-color: var(--brew-bg);
+        font-family: "Poppins", sans-serif;
+        /* Clean readable font */
+        color: var(--brew-dark);
+        margin: 0;
+        padding: 0;
+    }
+    .btn-success {
+        background: linear-gradient(135deg, #c67c4e, #8b4513);
+        border: none;
+    }
+    .btn-success:hover {
+        background: linear-gradient(135deg, #b56c3d, #6f3a10);
+    }
+    .btn-outline-danger {
+        border: 1px solid #d9534f;
+        color: #d9534f;
+    }
+    .btn-outline-danger:hover {
+        background: #d9534f;
+        color: white;
+    }
+    .navbar {
+        box-shadow: 0 2px 8px rgba(198, 124, 78, 0.15);
+    }
+    footer {
+        box-shadow: 0 -2px 8px rgba(198, 124, 78, 0.1);
+    }
+}
